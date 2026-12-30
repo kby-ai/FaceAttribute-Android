@@ -31,11 +31,11 @@ class MainActivity : AppCompatActivity() {
         textWarning = findViewById<TextView>(R.id.textWarning)
 
         var ret = FaceSDK.setActivation(
-            "cfdY3w5z3eiXLrCwqaMOu+eSdQy0DjqsNdsCSmJHrOfdiwbIz1St1UkrPGVbD95arIhp5zUQ/UIN\n" +
-                    "4kg4skquvYhj2Bbvt6Aa8Ru0gxoD7IAisA1cdel4SWwg2a1DNFc2NwJZu4SFRac4K527u8NZkNOm\n" +
-                    "U/1e1Rzw1LG15SKgUMpUiAuwIbM3CA3BWX3X9eV5GJQUtfCIcxZOy8uwub6vO5Axr8c4lUsWRo8v\n" +
-                    "PfNtVl3uQqaFfLZW42YfVucst8N9UMQwfQCaHSTg6ab7siinNe1lh+id1+ZZek6wcyb/XJjNAHmb\n" +
-                    "lJh4hTVXdB6DJAlJPs+1Lmm7yRkOo1LVTE9sVw=="
+            "YYqGc7CXQfhiwIjfwRdQFkjKbahqiO8k9uv23x8WgMMgeomgo55ZKC8mQvGtvAgsJ+dF3ckPsYOJ\n" +
+                    "adfl9lJWS2TDkiUne5jipfW3p22Pt1B1DOvI5e03REeBAbWBTliQ8SaSjMq4hwsn8Mct/Yp5S7iX\n" +
+                    "rI/C2AfQhVL0SpxLL7CXveb7YG6f86gZf5/SDdslXgNrI/7RgE8UM5W5tGNiO/7OryeXIlv0qXPd\n" +
+                    "q8CYGk0Jh+l22JfqPckxSJQiF6RHZcdBcxyJZadztQ73/w9vJxf/oWST2RU3c2DwrpfadFeuligr\n" +
+                    "y9e9nxUxITP3zm1+FEfIsPXAM6j8+Xn0HDD4Ow=="
         )
 
         if (ret == FaceSDK.SDK_SUCCESS) {
